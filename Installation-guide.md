@@ -28,7 +28,7 @@ Using your preferred browser go to:
 
     http://localhost:PORT
 
-> Do not forget you must have dataportal data in a mongodb instance o connect to a remote mongodb instance. MongoDB connection settings path is: `/config/config.js`
+> Do not forget you must have dataportal data in a mongodb instance to connect to a remote mongodb instance. MongoDB connection settings path is: `/config/config.js`
 
 ## Amazon EC2 Installation ##
 
@@ -92,4 +92,4 @@ This will invoke the Forever module and start our *Node.js* server (app.js). It 
 
 Now test the application using your preferred browser with the address and port of your server.
 
-> Do not forget you must have dataportal data in a mongodb instance o connect to a remote mongodb instance. MongoDB connection settings path is: `/config/config.js`
+> Do not forget you must have dataportal data in a mongodb instance to connect to a remote mongodb instance. MongoDB connection settings path is: `/config/config.js`
