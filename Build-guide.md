@@ -1,4 +1,4 @@
-## Local installation for testing purpose ##
+## Local build for testing purpose ##
 Use this guide if you want to install the *explorer* application on a local machine for testing purpose. We don´t recommend this kind of installation on production deployments.
 
 It´s required to have *node.js* and *npm* package manager installed before continuing with this guide.
