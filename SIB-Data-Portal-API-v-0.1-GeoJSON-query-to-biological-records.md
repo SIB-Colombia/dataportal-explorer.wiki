@@ -1,4 +1,4 @@
-The goal of the API to consultation REST of SIB Colombia's data portal is return of the occurrences of the biological records in GeoJSON format so they can be consumed by viewers and geospatial mapping tools.  
+The goal of the API to query REST of SIB Colombia's data portal is return of the occurrences of the biological records in GeoJSON format so they can be consumed by viewers and geospatial mapping tools.  
 
 The system get REST requests with protocol GET requesting a JSON object and receives like a answer the set of occurrences in GeoJson format (international standard for mapping data)
 
