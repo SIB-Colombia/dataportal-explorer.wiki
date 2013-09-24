@@ -1,5 +1,3 @@
-##SIB Data Portal - API v 0.1 GeoJSON consultation to biological records##
-
 The goal of the API to consultation REST of SIB Colombia's data portal is return of the occurrences of the biological records in GeoJSON format so they can be consumed by viewers and geospatial mapping tools.  
 
 The system get REST requests with protocol GET requesting a JSON object and receives like a answer the set of occurrences in GeoJson format (international standard for mapping data)
@@ -23,59 +21,59 @@ Syntax:
 
 where parameter list is a set of coded URL like code - value that including any of the following keys:
 
--**scientificname:** Returns the biological records whose scientific name corresponds to the requested.
+- **scientificname:** Returns the biological records whose scientific name corresponds to the requested.
 
--**taxonconceptkey:** Returns the biological records whose taxonomic key corresponds to the requested.
+- **taxonconceptkey:** Returns the biological records whose taxonomic key corresponds to the requested.
 
--**dataproviderkey:** Returns the biological records whose data provider corresponds to the requested key. 
+- **dataproviderkey:** Returns the biological records whose data provider corresponds to the requested key. 
 
--**dataresourcekey:** Returns the biological records whose data resource corresponds to the requested key.
+- **dataresourcekey:** Returns the biological records whose data resource corresponds to the requested key.
 
--**institutioncode:** Returns the biological records with the same code of the institution requested.
+- **institutioncode:** Returns the biological records with the same code of the institution requested.
 
--**collectioncode:** Returns the biological records with the same code of the collection requested.
+- **collectioncode:** Returns the biological records with the same code of the collection requested.
 
--**catalognumber:** Returns the biological records with the same code of catalog number requested.
+- **catalognumber:** Returns the biological records with the same code of catalog number requested.
 
--**minlatitude:** Returns the biological records located within the minimum latitude requested.
+- **minlatitude:** Returns the biological records located within the minimum latitude requested.
 
--**maxlatitude:** Returns the biological records located within the maximum latitude requested.
+- **maxlatitude:** Returns the biological records located within the maximum latitude requested.
 
--**minlongitude:** Returns the biological records located within the minimum longitude requested.
+- **minlongitude:** Returns the biological records located within the minimum longitude requested.
 
--**maxlongitude:** Returns the biological records located within the maximum longitude requested.
+- **maxlongitude:** Returns the biological records located within the maximum longitude requested.
 
--**mindepth:** Returns the biological records located within the minimum depth requested.
+- **mindepth:** Returns the biological records located within the minimum depth requested.
 
--**maxdepth:** Returns the biological records located within the maximum depth requested.
+- **maxdepth:** Returns the biological records located within the maximum depth requested.
 
--**cellid:** A cell identifier of one degree ( numbered from 0 for the cell with -180,-90 of the corner left lower to 64.799 for the cell with 180, 90 for the corner right upper, iterates over all longitudes for each latitude before to start the next latitude highest). The use of a cellid is more effective that use a bounding box for the same cell. The cellid parameter can be repeated within a single request - in the results are including the records of any of the specified cells.
+- **cellid:** A cell identifier of one degree ( numbered from 0 for the cell with -180,-90 of the corner left lower to 64.799 for the cell with 180, 90 for the corner right upper, iterates over all longitudes for each latitude before to start the next latitude highest). The use of a cellid is more effective that use a bounding box for the same cell. The cellid parameter can be repeated within a single request - in the results are including the records of any of the specified cells.
 
--**centicellid:** A cell identifier of 0.1 degree inside a one degree cell ( numbered from 0 for the cell of the corner left lower, to 99 for the cell for the corner right upper, iterates over all longitudes for each latitude before to start the next latitude highest). The centicellid parameter can be repeated within a single request - in the results are including the records of any of the specified cells.
+- **centicellid:** A cell identifier of 0.1 degree inside a one degree cell ( numbered from 0 for the cell of the corner left lower, to 99 for the cell for the corner right upper, iterates over all longitudes for each latitude before to start the next latitude highest). The centicellid parameter can be repeated within a single request - in the results are including the records of any of the specified cells.
 
--**pointtocellid:** A cell identifier of 0.2 degree inside a one degree cell. The pointtocellid parameter can be repeated within a single request - in the results are including the records of any of the specified cells.
+- **pointtocellid:** A cell identifier of 0.2 degree inside a one degree cell. The pointtocellid parameter can be repeated within a single request - in the results are including the records of any of the specified cells.
 
--**pointfilecellid:** A cell identifier of 0.5 degree inside a one degree cell. The pointfilecellid parameter can be repeated within a single request - in the results are including the records of any of the specified cells.
+- **pointfilecellid:** A cell identifier of 0.5 degree inside a one degree cell. The pointfilecellid parameter can be repeated within a single request - in the results are including the records of any of the specified cells.
 
--**originisocountrycode:** Returns the biological records located within the country requested through iso code. 
+- **originisocountrycode:** Returns the biological records located within the country requested through iso code. 
 
--**originisodepartmentcode:** Returns the biological records located within the department requested through iso code. 
+- **originisodepartmentcode:** Returns the biological records located within the department requested through iso code. 
 
--**stardate:** Returns the biological records embedded after the date provided, (format YYYY-MM-DD, ex, 2013-09-24).
+- **stardate:** Returns the biological records embedded after the date provided, (format YYYY-MM-DD, ex, 2013-09-24).
 
--**enddate:** Returns the biological records embedded before the date provided, (format YYYY-MM-DD, ex, 2013-09-24).
+- **enddate:** Returns the biological records embedded before the date provided, (format YYYY-MM-DD, ex, 2013-09-24).
 
--**startyear:** Returns the biological records embedded after the year provided, (format YYYY).
+- **startyear:** Returns the biological records embedded after the year provided, (format YYYY).
 
--**endyear:** Returns the biological records embedded before the year provided, (format YYYY).
+- **endyear:** Returns the biological records embedded before the year provided, (format YYYY).
 
--**year:** Returns the biological records embedded in the year provided, (format YYYY).
+- **year:** Returns the biological records embedded in the year provided, (format YYYY).
 
--**modifiedsince:** Returns the biological records embedded or modified after the date provided, (format YYYY-MM-DD, ex, 2013-09-24).
+- **modifiedsince:** Returns the biological records embedded or modified after the date provided, (format YYYY-MM-DD, ex, 2013-09-24).
 
--**startindex:** Returns the subset of matching rows strarting at the index supplied (zero-based index). If not supplied, the response includes records starting with the first matching record (equivalent to startindex=0).
+- **startindex:** Returns the subset of matching rows strarting at the index supplied (zero-based index). If not supplied, the response includes records starting with the first matching record (equivalent to startindex=0).
 
--**maxresults:** Returns the maximum number of desired biological records in the query (If the value of maxresults is greater than 1000, the system only shows the first 1000 biological records).
+- **maxresults:** Returns the maximum number of desired biological records in the query (If the value of maxresults is greater than 1000, the system only shows the first 1000 biological records).
 
 **Please take in count that the parameter list values must be written in lowercase and you only can use the same parameter one time in all the query.**
 
