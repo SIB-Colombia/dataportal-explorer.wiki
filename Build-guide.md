@@ -1,7 +1,7 @@
 ## Local build for testing purpose ##
 Use this guide if you want to install the *explorer* application on a local machine for testing purpose. We don´t recommend this kind of installation on production deployments.
 
-It´s required to have *node.js* and *npm* package manager installed before continuing with this guide.
+It´s required to have *node.js*, *npm* (Node package manager), *mongodb* and *elasticsearch* (you can use the guie: [https://github.com/SIB-Colombia/dataportal-explorer/wiki/How-to-install-node,-npm,-mariadb,-mongodb-and-elascticsearch-on-Ubuntu](https://github.com/SIB-Colombia/dataportal-explorer/wiki/How-to-install-node,-npm,-mariadb,-mongodb-and-elascticsearch-on-Ubuntu)) installed before continuing with this guide.
 
 On your preferred destination folder clone the application from github repository:
 
