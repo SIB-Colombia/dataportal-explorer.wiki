@@ -53,7 +53,7 @@ You must respect jump of lines in the previous code
 
 Next, install **MongoDB** and the **sysstat** diagnostic tools:
 
-    sudo yum -y install mongo-10gen-server
+    sudo yum -y install mongo-10gen-server mongodb-org-shell
     sudo yum -y install sysstat
 
 We are using `/var/lib/mongo` folder to save database, log and journal data, you can another folder path.
