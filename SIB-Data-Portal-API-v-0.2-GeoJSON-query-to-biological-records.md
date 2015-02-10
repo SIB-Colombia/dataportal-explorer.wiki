@@ -23,6 +23,8 @@ where parameter list is a set of coded URL like code - value that including any 
 
 - **scientificname:** Returns the biological records whose scientific name corresponds to the requested.
 
+- **commonname:** Returns the biological records whose common name corresponds to the requested.
+
 - **taxonconceptkey:** Returns the biological records whose taxonomic key corresponds to the requested.
 
 - **dataproviderkey:** Returns the biological records whose data provider corresponds to the requested key. 
@@ -60,6 +62,10 @@ where parameter list is a set of coded URL like code - value that including any 
 - **originisodepartmentcode:** Returns the biological records located within the department requested through iso code.
 
 - **originisocountycode:** Returns the biological records located within the county requested through iso code.
+
+- **originparamocode:** Returns the biological records located within the "paramo" requested through iso code.
+
+- **originmarinezonecode:** Returns the biological records located within the marine zone requested through iso code.
 
 - **stardate:** Returns the biological records embedded after the date provided, (format YYYY-MM-DD, ex, 2013-09-24).
 
