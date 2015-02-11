@@ -97,829 +97,132 @@ This query returns the first 100 biological records that are located in Colombia
 
 The response received as GeoJSON to make this request is:
 
-
-    "hostUrl": "http://maps.sibcolombia.net/rest/occurrences/mappoints",
-    "query": {
-        "originisocountrycode": "CO",
-        "scientificname": "Euterpe precatoria",
-        "maxresults": "100"
-    },
-    "count": "100",
-    "start": 0,
-    "totalMatched": 6324,
-    "type": "FeatureCollection",
-    "features": [
-        {
-            "taxonName": "Euterpe precatoria",
-            "type": "Feature",
-            "key": "674240",
-            "geometry": {
-                "type": "GeometryCollection",
-                "geometries": [
-                    {
-                        "occurrenceID": "674240",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.9019",
-                            "2.60194"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "674336",
-                        "type": "Point",
-                        "coordinates": [
-                            "-66.8575",
-                            "1.22978"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "377950",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.5",
-                            "5.56667"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "377957",
-                        "type": "Point",
-                        "coordinates": [
-                            "-73.385",
-                            "4.58583"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "795061",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.03",
-                            "3.92"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "934019",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.7",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "940099",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "941311",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.76",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "936360",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.72",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "936365",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.72",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "936672",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.72",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "935495",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.72",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "935539",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.72",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "935827",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.72",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931600",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "932128",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "932854",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "932894",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "932912",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931943",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931944",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "932333",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "932409",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "938231",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.72",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "941115",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.76",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "934983",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.7",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "935753",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.72",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "936236",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.72",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "939835",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "940105",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "940681",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.76",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "941254",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.76",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "941233",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.76",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "941238",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.76",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "941496",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.76",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "942848",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "941777",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.75",
-                            "5.43"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "943547",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "942415",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "943950",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.71",
-                            "5.38"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "944620",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.7",
-                            "5.41"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "944658",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.7",
-                            "5.41"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "944714",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.7",
-                            "5.41"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "944770",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.7",
-                            "5.41"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "934068",
-                        "type": "Point",
-                        "coordinates": [
-                            "-76.7",
-                            "5.39"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931404",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931406",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931435",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931197",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "929881",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.25",
-                            "3.97"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "929906",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.25",
-                            "3.97"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "929979",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.25",
-                            "3.97"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "930413",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.19",
-                            "4.03"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931337",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931544",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "931736",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77.21",
-                            "3.99"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "795074",
-                        "type": "Point",
-                        "coordinates": [
-                            "-77",
-                            "3.92"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897018",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897038",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897043",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897096",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897101",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897103",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897126",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897132",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897153",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897166",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897171",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897391",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897402",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897428",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897446",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897508",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897716",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897722",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897703",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897778",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897838",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897843",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897856",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897867",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897937",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897942",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897948",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897961",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "897973",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.66",
-                            "3.81"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "898708",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.82",
-                            "3.74"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "898752",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.82",
-                            "3.74"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "898776",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.82",
-                            "3.74"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "898853",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.82",
-                            "3.74"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "899196",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.82",
-                            "3.74"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "899222",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.82",
-                            "3.74"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "899228",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.82",
-                            "3.74"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "899248",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.82",
-                            "3.74"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "894492",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.38",
-                            "3.86"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "894502",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.38",
-                            "3.86"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "894486",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.38",
-                            "3.86"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "894508",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.38",
-                            "3.86"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "894528",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.38",
-                            "3.86"
-                        ]
-                    },
-                    {
-                        "occurrenceID": "894533",
-                        "type": "Point",
-                        "coordinates": [
-                            "-68.38",
-                            "3.86"
-                        ]
-                    }
-                ]
-            }
-        }
-    ]
+{
+	    "hostUrl": "http://192.168.3.142:3000/rest/occurrences/mappoints",
+	    "query": {
+	        "originisocountrycode": "CO",
+	        "scientificname": "Euterpe precatoria",
+	        "maxresults": "10"
+	    },
+	    "count": "10",
+	    "start": 0,
+	    "totalMatched": 4579,
+	    "type": "FeatureCollection",
+	    "features": [
+	        {
+	            "type": "Feature",
+	            "properties": {
+	                "taxonName": "Euterpe precatoria",
+	                "key": 795053
+	            },
+	            "geometry": {
+	                "type": "GeometryCollection",
+	                "geometries": [
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 795053
+	                        },
+	                        "coordinates": [
+	                            "-77.03",
+	                            "3.92"
+	                        ]
+	                    },
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 795072
+	                        },
+	                        "coordinates": [
+	                            "-74.65",
+	                            "5.88"
+	                        ]
+	                    },
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 595829
+	                        },
+	                        "coordinates": [
+	                            "-73.83",
+	                            "3.83"
+	                        ]
+	                    },
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 597604
+	                        },
+	                        "coordinates": [
+	                            "-71.12",
+	                            "2.65"
+	                        ]
+	                    },
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 587822
+	                        },
+	                        "coordinates": [
+	                            "-72.05",
+	                            "-0.74"
+	                        ]
+	                    },
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 584251
+	                        },
+	                        "coordinates": [
+	                            "-68.32",
+	                            "3.99"
+	                        ]
+	                    },
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 584259
+	                        },
+	                        "coordinates": [
+	                            "-71.89",
+	                            "-0.77"
+	                        ]
+	                    },
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 584540
+	                        },
+	                        "coordinates": [
+	                            "-71.89",
+	                            "-0.75"
+	                        ]
+	                    },
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 582992
+	                        },
+	                        "coordinates": [
+	                            "-70.9",
+	                            "-1.41"
+	                        ]
+	                    },
+	                    {
+	                        "type": "Point",
+	                        "properties": {
+	                            "occurrenceID": 583225
+	                        },
+	                        "coordinates": [
+	                            "-71.03",
+	                            "-1.16"
+	                        ]
+	                    }
+	                ]
+	            }
+	        }
+	    ]
+	}
 
 For more information about the structure of the GeoJSON format, please see:
 
