@@ -87,18 +87,18 @@ where parameter list is a set of coded URL like code - value that including any 
 
 ###Examples###
 
-- **http://maps.sibcolombia.net/rest/occurrences/mappoints?originisocountrycode=CO&maxresults=100**
+- **http://maps.sibcolombia.net/rest/occurrences/mappoints?originisocountrycode=CO&maxresults=10**
 
 This query returns the first 100 biological records that are located in Colombia (CO).
 
-- **http://maps.sibcolombia.net/rest/occurrences/mappoints?originisocountrycode=CO&scientificname=Euterpe+precatoria&maxresults=100**
+- **http://maps.sibcolombia.net/rest/occurrences/mappoints?originisocountrycode=CO&scientificname=Euterpe+precatoria&maxresults=10**
 
 This query returns the first 100 biological records that are located in Colombia (CO), whse scientific name is: "Euterpe precatoria".
 
 The response received as GeoJSON to make this request is:
 
     {
-        "hostUrl": "http://192.168.3.142:3000/rest/occurrences/mappoints",
+        "hostUrl": "http://maps.sibcolombia.net/rest/occurrences/mappoints",
         "query": {
             "originisocountrycode": "CO",
             "scientificname": "Euterpe precatoria",
