@@ -93,7 +93,7 @@ This query returns the first 100 biological records that are located in Colombia
 
 - **http://maps.sibcolombia.net/rest/occurrences/mappoints?originisocountrycode=CO&scientificname=Euterpe+precatoria&maxresults=10**
 
-This query returns the first 100 biological records that are located in Colombia (CO), whse scientific name is: "Euterpe precatoria".
+This query returns the first 10 biological records that are located in Colombia (CO), whse scientific name is: "Euterpe precatoria".
 
 The response received as GeoJSON to make this request is:
 
