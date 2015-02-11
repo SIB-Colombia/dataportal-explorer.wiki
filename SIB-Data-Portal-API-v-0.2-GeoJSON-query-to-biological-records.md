@@ -63,9 +63,9 @@ where parameter list is a set of coded URL like code - value that including any 
 
 - **originisocountycode:** Returns the biological records located within the county requested through iso code.
 
-- **originparamocode:** Returns the biological records located within the "paramo" requested through iso code.
+- **originparamocode:** Returns the biological records located within the "paramo" requested.
 
-- **originmarinezonecode:** Returns the biological records located within the marine zone requested through iso code.
+- **originmarinezonecode:** Returns the biological records located within the marine zone requested.
 
 - **stardate:** Returns the biological records embedded after the date provided, (format YYYY-MM-DD, ex, 2013-09-24).
 
