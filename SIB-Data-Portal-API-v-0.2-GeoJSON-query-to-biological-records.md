@@ -107,6 +107,7 @@ The response received as GeoJSON to make this request is:
     "count": "100",
     "start": 0,
     "totalMatched": 6324,
+    "type": "FeatureCollection",
     "features": [
         {
             "taxonName": "Euterpe precatoria",
