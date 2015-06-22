@@ -39,6 +39,8 @@ Test if node is working:
 > this must show a `>` indicator  
 > press Ctrl+C two times to close node interpreter
 
+If you receive a "Command not found" message, close your SSH connection and reconnect. This loads the PATH information you added into /etc/sudoers earlier.
+
 ## Second step: Install and configure MongoDB database ##
 > Based on [http://docs.mongodb.org/ecosystem/tutorial/install-mongodb-on-amazon-ec2/](http://docs.mongodb.org/ecosystem/tutorial/install-mongodb-on-amazon-ec2/ "Installing mongodb on Amazon EC2 tutorial")
 
