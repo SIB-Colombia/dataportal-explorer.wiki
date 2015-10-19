@@ -28,7 +28,7 @@ Append the value `:/usr/local/bin`
 
 ### Installing npm (Node Package Manager) ###
 
-    git clone https://github.com/isaacs/npm.git
+    git clone https://github.com/npm/npm.git
     cd npm
     sudo make install
 
