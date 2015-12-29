@@ -7,7 +7,7 @@ To compile node we need gcc, make and git to import node source code:
 
 Cloning node.js source code:
 
-    git clone git://github.com/nodejs/node.git
+    git clone https://github.com/nodejs/node.git
 
 Compile and install node.js
 
