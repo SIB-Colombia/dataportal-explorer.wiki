@@ -2,7 +2,7 @@ The goal of the API to query REST of SIB Colombia's data portal is return of the
 
 The system get REST requests with protocol GET requesting a JSON object and receives like a answer the set of occurrences in GeoJson format (international standard for mapping data)
 
-###Consultation URL###
+###Request URL###
 Syntax:
 
 **http://maps.sibcolombia.net/rest/occurrences/<`action`>?<`parameter list`>**
