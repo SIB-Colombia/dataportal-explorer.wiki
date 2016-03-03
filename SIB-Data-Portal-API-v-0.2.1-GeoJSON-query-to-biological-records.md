@@ -1,19 +1,19 @@
-The goal of the API to query REST of SIB Colombia's data portal is return of the occurrences of the biological records in GeoJSON format so they can be consumed by viewers and geospatial mapping tools.  
+The goal of the API to query REST of SIB Colombia's data portal is return the occurrences of the biological records in GeoJSON format so they can be consumed by viewers and geospatial mapping tools.  
 
-The system get REST requests with protocol GET requesting a JSON object and receives like a answer the set of occurrences in GeoJson format (international standard for mapping data)
+The system solves REST requests with protocol GET requesting a JSON object and receives like an answer the set of occurrences in GeoJson format (international standard for mapping data)
 
 ###Request URL###
 Syntax:
 
 **http://maps.sibcolombia.net/rest/occurrences/<`action`>?<`parameter list`>**
 
-Where *http://maps.sibcolombia.net* corresponds to URL where is installed the SIB Colombia's data portal that is to be consumed and */rest/occurrences/* is the web services route that provides the geographic points for biological records.
+Where *http://maps.sibcolombia.net* corresponds to the URL where is installed the SIB Colombia's data portal that is going to be consumed and */rest/occurrences/* is the web services route that provides the geographic points for biological records.
 
-###Action###
+###Actions###
 
-- mappoints: returns a biological records list like points (longitude, latitude).
+- mappoints: Returns a biological records list like points (longitude, latitude).
 
-###Mappoints action###
+###Mappoints options###
 
 Syntax:
 
