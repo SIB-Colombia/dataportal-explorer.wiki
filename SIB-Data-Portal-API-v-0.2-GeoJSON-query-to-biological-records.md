@@ -25,6 +25,23 @@ where parameter list is a set of coded URL like code - value that including any 
 
 - **commonname:** Returns the biological records whose common name corresponds to the requested.
 
+- **taxonname:** Returns biological records whose taxonomic name corresponds to the requested.
+<br>**Example:**
+`http://maps.sibcolombia.net/rest/occurrences/mappoints?taxonname=animalia`
+
+- **basisofrecord:** Returns biological records whose basis of record name corresponds to the requested.
+<br>**Some valid names for basis of records:** espécimen preservado, espécimen fosilizado, espécimen vivo, observación humana, observación con máquina, imagen fija, imagen en movimiento, grabación de sonido, otro espécimen, desconocido.
+<br>**Example:**
+`http://maps.sibcolombia.net/rest/occurrences/mappoints?basisofrecord=observación+humana`
+
+- **departmentname:** Returns biological records whose department name corresponds to request.
+<br>**Example:**
+`http://maps.sibcolombia.net/rest/occurrences/mappoints?departmentname=antioquia`
+
+- **locality:** Returns biological records whose geographical locality (municipio) name corresponds to request.
+<br>**Example:**
+`http://maps.sibcolombia.net/rest/occurrences/mappoints?locality=garagoa`
+
 - **taxonconceptkey:** Returns the biological records whose taxonomic key corresponds to the requested.
 
 - **dataproviderkey:** Returns the biological records whose data provider corresponds to the requested key. 
