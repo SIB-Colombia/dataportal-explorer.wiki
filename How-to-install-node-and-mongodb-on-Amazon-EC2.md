@@ -12,6 +12,7 @@ Cloning node.js source code:
 Compile and install node.js
 
     cd node
+    git checkout tags/<NODE_VERSION>
     ./configure 
     make
     sudo make install
