@@ -45,6 +45,15 @@ If you receive a "Command not found" message, close your SSH connection and reco
 ## Second step: Install and configure MongoDB database ##
 > Based on [http://docs.mongodb.org/ecosystem/tutorial/install-mongodb-on-amazon-ec2/](http://docs.mongodb.org/ecosystem/tutorial/install-mongodb-on-amazon-ec2/ "Installing mongodb on Amazon EC2 tutorial")
 
+For the latest stable release of MongoDB
+Do the following:
+
+    echo "[10gen]
+    name=10gen Repository
+    baseurl=https://repo.mongodb.org/yum/amazon/2013.03/mongodb-org/3.3/x86_64/
+    gpgcheck=0" | sudo tee -a /etc/yum.repos.d/10gen.repo
+
+
 First add an entry to the local **yum** repository for MondoDB
 
     echo "[10gen]
